@@ -90,21 +90,15 @@ A few projects from my repositories — open any title to explore the source and
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/mh-majumdar?tab=repositories"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=mh-majumdar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&card_width=495&card_height=195&title_color=089DBB&icon_color=089DBB&bg_color=0D1117&text_color=C9D1D9" alt="GitHub profile statistics" /></a>
+      <a href="https://github.com/mh-majumdar?tab=repositories"><img width="495" height="195" src="https://github-readme-stats.vercel.app/api?username=mh-majumdar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&title_color=089DBB&icon_color=089DBB&bg_color=0D1117&text_color=C9D1D9" alt="GitHub profile statistics" /></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/mh-majumdar?tab=repositories"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mh-majumdar&layout=compact&langs_count=6&hide_border=true&card_width=495&card_height=195&title_color=089DBB&bg_color=0D1117&text_color=C9D1D9" alt="Most-used languages across public repositories" /></a>
+      <a href="https://github.com/mh-majumdar?tab=repositories"><img width="495" height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mh-majumdar&layout=compact&langs_count=6&hide_border=true&title_color=089DBB&bg_color=0D1117&text_color=C9D1D9" alt="Most-used languages across public repositories" /></a>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <table width="50%">
-        <tr>
-          <td align="center">
-            <img width="100%" src="https://streak-stats.demolab.com?user=mh-majumdar&theme=tokyonight&hide_border=true&card_width=495&background=0D1117&ring=089DBB&fire=089DBB&currStreakLabel=089DBB" alt="GitHub contribution streak" />
-          </td>
-        </tr>
-      </table>
+      <img width="495" height="195" src="https://streak-stats.demolab.com?user=mh-majumdar&theme=tokyonight&hide_border=true&background=0D1117&ring=089DBB&fire=089DBB&currStreakLabel=089DBB" alt="GitHub contribution streak" />
     </td>
   </tr>
 </table>
