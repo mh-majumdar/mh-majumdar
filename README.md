@@ -4,9 +4,9 @@
 
 <a href="https://github.com/mh-majumdar"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=089DBB&center=true&vCenter=true&width=650&lines=Oracle+EBS+Technical+Professional;Oracle+APEX+%7C+SQL+%26+PL%2FSQL;Enterprise+Application+Developer;Python+%7C+Django+%7C+Flask;Turning+business+problems+into+solutions" alt="Professional roles" /></a>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mh-majumdar.github.io/portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.mh-majumdar.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mh-majumdar/)
-[![Email](https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mh.majumdar1952@gmail.com)
+[![Email](https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hasanmehedi.contact@gmail.com)
 
 </div>
 
@@ -90,20 +90,21 @@ A few projects from my repositories — open any title to explore the source and
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/mh-majumdar?tab=repositories"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=mh-majumdar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&title_color=089DBB&icon_color=089DBB&bg_color=0D1117&text_color=C9D1D9" alt="GitHub profile statistics" /></a>
+      <a href="https://github.com/mh-majumdar?tab=repositories"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=mh-majumdar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&card_width=495&card_height=195&title_color=089DBB&icon_color=089DBB&bg_color=0D1117&text_color=C9D1D9" alt="GitHub profile statistics" /></a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/mh-majumdar?tab=repositories"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mh-majumdar&layout=compact&langs_count=6&hide_border=true&title_color=089DBB&bg_color=0D1117&text_color=C9D1D9" alt="Most-used languages across public repositories" /></a>
+      <a href="https://github.com/mh-majumdar?tab=repositories"><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mh-majumdar&layout=compact&langs_count=6&hide_border=true&card_width=495&card_height=195&title_color=089DBB&bg_color=0D1117&text_color=C9D1D9" alt="Most-used languages across public repositories" /></a>
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <img width="88%" src="https://streak-stats.demolab.com?user=mh-majumdar&theme=tokyonight&hide_border=true&background=0D1117&ring=089DBB&fire=089DBB&currStreakLabel=089DBB" alt="GitHub contribution streak" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/mh-majumdar?tab=overview&from=2020-01-01&to=2026-12-31"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mh-majumdar&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117&color=C9D1D9&line=089DBB&point=FFFFFF" alt="GitHub contribution activity graph" /></a>
+      <table width="50%">
+        <tr>
+          <td align="center">
+            <img width="100%" src="https://streak-stats.demolab.com?user=mh-majumdar&theme=tokyonight&hide_border=true&card_width=495&background=0D1117&ring=089DBB&fire=089DBB&currStreakLabel=089DBB" alt="GitHub contribution streak" />
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
